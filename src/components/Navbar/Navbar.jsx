@@ -11,11 +11,27 @@ export default function Navbar() {
 
     return (
         <nav className="navbar">
-            <div className="logo">
-                <h1 style={{ cursor: 'pointer' }} onClick={() => {
-                    document.getElementById('home')?.scrollIntoView({ behavior: 'smooth' });
-                }}>Nobthah</h1>
-            </div>
+     <nav className="navbar">
+  <div
+    className="logo"
+    style={{
+      display: "flex",
+      alignItems: "center",
+      gap: "10px",
+      cursor: "pointer",
+    }}
+    onClick={() => {
+      document.getElementById("home")?.scrollIntoView({ behavior: "smooth" });
+    }}
+  >
+    <img
+      src="/nobtha.png"
+      alt="Nobthah Logo"
+      style={{ height: "40px" }}
+    />
+
+</div>
+
 
             <div className="links">
                 <a href="#home" onClick={(e) => {
